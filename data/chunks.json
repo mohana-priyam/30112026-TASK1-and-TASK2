@@ -1,0 +1,207 @@
+[
+    {
+        "text": "HR POLICY 1. Employee Attendance Employees must follow the company's attendance policy. Employees should report to work on time and record their attendance daily. 2. Work From Home Employees may work remotely with manager approval. Remote employees must remain available during working hours. 3. Performance Review Employee performance is reviewed annually. Managers evaluate performance based on productivity and quality of work.",
+        "metadata": {
+            "source": "hr_policy.pdf",
+            "source_type": "pdf",
+            "page": 1,
+            "chunk": 1
+        }
+    },
+    {
+        "text": "LEAVE POLICY 1. Casual Leave Employees are eligible for 12 casual leave days per year. 2. Sick Leave Employees can request sick leave when they are unwell. Medical documentation may be required for extended sick leave. 3. Earned Leave Employees are eligible for 15 earned leave days per year. Leave requests must be approved by the reporting manager. 4. Leave Balance Employees can check their remaining leave balance through HR.",
+        "metadata": {
+            "source": "leave_policy.pdf",
+            "source_type": "pdf",
+            "page": 1,
+            "chunk": 1
+        }
+    },
+    {
+        "text": "SALARY POLICY 1. Salary Cycle Employee salaries are processed monthly. Salary is normally credited on the last working day of each month. 2. Salary Revision Salary revisions are reviewed annually based on performance. 3. Payslip Employees can access their monthly payslips through the employee portal. 4. Deductions Applicable tax and statutory deductions are calculated according to company policy.",
+        "metadata": {
+            "source": "salary_policy.pdf",
+            "source_type": "pdf",
+            "page": 1,
+            "chunk": 1
+        }
+    },
+    {
+        "text": "Employee Id: 101. Name: Arun. Department: IT. Designation: Developer. Salary: 45000",
+        "metadata": {
+            "source": "employees.csv",
+            "source_type": "csv",
+            "row": 1
+        }
+    },
+    {
+        "text": "Employee Id: 102. Name: Priya. Department: HR. Designation: HR Executive. Salary: 40000",
+        "metadata": {
+            "source": "employees.csv",
+            "source_type": "csv",
+            "row": 2
+        }
+    },
+    {
+        "text": "Employee Id: 103. Name: Karthik. Department: Finance. Designation: Accountant. Salary: 38000",
+        "metadata": {
+            "source": "employees.csv",
+            "source_type": "csv",
+            "row": 3
+        }
+    },
+    {
+        "text": "Employee Id: 104. Name: Divya. Department: IT. Designation: Tester. Salary: 42000",
+        "metadata": {
+            "source": "employees.csv",
+            "source_type": "csv",
+            "row": 4
+        }
+    },
+    {
+        "text": "Employee Id: 105. Name: Rahul. Department: Sales. Designation: Sales Executive. Salary: 35000",
+        "metadata": {
+            "source": "employees.csv",
+            "source_type": "csv",
+            "row": 5
+        }
+    },
+    {
+        "text": "Employee Id: 106. Name: Meena. Department: HR. Designation: HR Manager. Salary: 60000",
+        "metadata": {
+            "source": "employees.csv",
+            "source_type": "csv",
+            "row": 6
+        }
+    },
+    {
+        "text": "Employee Id: 107. Name: Vijay. Department: IT. Designation: Senior Developer. Salary: 65000",
+        "metadata": {
+            "source": "employees.csv",
+            "source_type": "csv",
+            "row": 7
+        }
+    },
+    {
+        "text": "Employee Id: 108. Name: Anitha. Department: Finance. Designation: Analyst. Salary: 48000",
+        "metadata": {
+            "source": "employees.csv",
+            "source_type": "csv",
+            "row": 8
+        }
+    },
+    {
+        "text": "Employee Id: 109. Name: Suresh. Department: Sales. Designation: Sales Manager. Salary: 55000",
+        "metadata": {
+            "source": "employees.csv",
+            "source_type": "csv",
+            "row": 9
+        }
+    },
+    {
+        "text": "Employee Id: 110. Name: Kavya. Department: IT. Designation: Data Engineer. Salary: 58000",
+        "metadata": {
+            "source": "employees.csv",
+            "source_type": "csv",
+            "row": 10
+        }
+    },
+    {
+        "text": "Leave Id: 1. Employee Id: 101. Employee Name: Arun. Leave Type: Casual. Total Leaves: 12. Used Leaves: 4. Balance: 8",
+        "metadata": {
+            "source": "leaves.csv",
+            "source_type": "csv",
+            "row": 1
+        }
+    },
+    {
+        "text": "Leave Id: 2. Employee Id: 102. Employee Name: Priya. Leave Type: Sick. Total Leaves: 12. Used Leaves: 3. Balance: 9",
+        "metadata": {
+            "source": "leaves.csv",
+            "source_type": "csv",
+            "row": 2
+        }
+    },
+    {
+        "text": "Leave Id: 3. Employee Id: 103. Employee Name: Karthik. Leave Type: Casual. Total Leaves: 12. Used Leaves: 5. Balance: 7",
+        "metadata": {
+            "source": "leaves.csv",
+            "source_type": "csv",
+            "row": 3
+        }
+    },
+    {
+        "text": "Leave Id: 4. Employee Id: 104. Employee Name: Divya. Leave Type: Earned. Total Leaves: 15. Used Leaves: 6. Balance: 9",
+        "metadata": {
+            "source": "leaves.csv",
+            "source_type": "csv",
+            "row": 4
+        }
+    },
+    {
+        "text": "Leave Id: 5. Employee Id: 105. Employee Name: Rahul. Leave Type: Casual. Total Leaves: 12. Used Leaves: 2. Balance: 10",
+        "metadata": {
+            "source": "leaves.csv",
+            "source_type": "csv",
+            "row": 5
+        }
+    },
+    {
+        "text": "Leave Id: 6. Employee Id: 106. Employee Name: Meena. Leave Type: Earned. Total Leaves: 15. Used Leaves: 5. Balance: 10",
+        "metadata": {
+            "source": "leaves.csv",
+            "source_type": "csv",
+            "row": 6
+        }
+    },
+    {
+        "text": "Leave Id: 7. Employee Id: 107. Employee Name: Vijay. Leave Type: Casual. Total Leaves: 12. Used Leaves: 3. Balance: 9",
+        "metadata": {
+            "source": "leaves.csv",
+            "source_type": "csv",
+            "row": 7
+        }
+    },
+    {
+        "text": "Leave Id: 8. Employee Id: 108. Employee Name: Anitha. Leave Type: Sick. Total Leaves: 12. Used Leaves: 4. Balance: 8",
+        "metadata": {
+            "source": "leaves.csv",
+            "source_type": "csv",
+            "row": 8
+        }
+    },
+    {
+        "text": "Leave Id: 9. Employee Id: 109. Employee Name: Suresh. Leave Type: Earned. Total Leaves: 15. Used Leaves: 7. Balance: 8",
+        "metadata": {
+            "source": "leaves.csv",
+            "source_type": "csv",
+            "row": 9
+        }
+    },
+    {
+        "text": "Leave Id: 10. Employee Id: 110. Employee Name: Kavya. Leave Type: Casual. Total Leaves: 12. Used Leaves: 1. Balance: 11",
+        "metadata": {
+            "source": "leaves.csv",
+            "source_type": "csv",
+            "row": 10
+        }
+    },
+    {
+        "text": "HR-204: Work From Home Policy. Employees must obtain manager approval before working remotely. Employees must remain available during working hours.",
+        "metadata": {
+            "source": "benchmark_hr_policy.txt",
+            "source_type": "benchmark",
+            "page": 1,
+            "chunk": 1
+        }
+    },
+    {
+        "text": "LEAVE-105: Casual Leave Policy. Employees are eligible for 12 casual leave days per year. Leave requests must be approved by the reporting manager.",
+        "metadata": {
+            "source": "benchmark_leave_policy.txt",
+            "source_type": "benchmark",
+            "page": 1,
+            "chunk": 1
+        }
+    }
+]
